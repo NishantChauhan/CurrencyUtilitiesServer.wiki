@@ -1,3 +1,9 @@
+* 1-June-2020 - Improvements to Continuous Integration
+  
+  1. Added Support for Heroku Deployment
+  2. Added Heroku Deployment to Github Actions
+
+
 * 26-May-2020 - Added Heroku Support
 
   1. Enables Java 11 support
